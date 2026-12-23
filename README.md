@@ -1,1 +1,1 @@
-Trabalho de graduação (TG) apresentado a banca da FATEC-SJC.
+Trabalho de graduação (TG) apresentado à banca da FATEC-SJC.
